@@ -1,4 +1,4 @@
-﻿# RT3S-SSTV
+# RT3S-SSTV
 
 [English](README.md) | **Português (BR)**
 
@@ -22,6 +22,12 @@ recentes**. O app lê essa área pela porta serial USB do rádio, converte as im
 - Imagens com o mesmo horário e modo se sobrescrevem. O rádio guarda só 8, então baixe com frequência.
 - Salva o dump bruto (`.bin`) ou abre um já salvo, sem rádio.
 - Somente leitura: o app nunca grava no rádio.
+
+## Capturas de tela
+
+![Janela principal](docs/screenshot-main.png)
+
+![Imagens baixadas](docs/screenshot-pictures.png)
 
 ## Uso
 

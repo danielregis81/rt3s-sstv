@@ -1,4 +1,4 @@
-﻿# RT3S-SSTV
+# RT3S-SSTV
 
 **English** | [Português (BR)](README.pt-BR.md)
 
@@ -23,6 +23,12 @@ The firmware saves every SSTV picture of 30 lines or more to the radio's SPI fla
 - Pictures with the same time and mode overwrite each other. The radio keeps only 8, so download regularly.
 - Can save the raw store (`.bin`) or open a saved one without a radio.
 - Read-only: the app never writes to the radio.
+
+## Screenshots
+
+![Main window](docs/screenshot-main.png)
+
+![Downloaded pictures](docs/screenshot-pictures.png)
 
 ## Use
 
